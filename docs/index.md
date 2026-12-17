@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá — Aptología (997 estudios)
+# Estudios de vivienda: Canadá — Aptología (998 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -458,6 +458,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Duncan (Canadá) vs Saanich (Canadá): Saanich (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-vs-saanich.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-vs-saanich>
 - [Venta en Duncan (Canadá) vs Saint-Cyprien (Francia): Duncan (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-saint-cyprien-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-saint-cyprien-fr>
 - [Venta en Duncan (Canadá) vs Santa Cruz de la Sierra (Bolivia): Duncan (Canadá) es 4,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-santa-cruz-de-la-sierra-bo>
+- [Venta en Duncan (Canadá) vs Santa Teresita (Argentina): Duncan (Canadá) es 14,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-santa-teresita-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-santa-teresita-ar>
 - [Venta en Duncan (Canadá) vs Santo Domingo (República Dominicana): Duncan (Canadá) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-santo-domingo-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-santo-domingo-do>
 - [Venta en Duncan (Canadá) vs São Caetano do Sul (Brasil): Duncan (Canadá) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-sao-caetano-do-sul-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-sao-caetano-do-sul-br>
 - [Venta en Duncan (Canadá) vs São Vicente (Portugal): Duncan (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-duncan-ca-vs-sao-vicente-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-duncan-ca-vs-sao-vicente-pt>
