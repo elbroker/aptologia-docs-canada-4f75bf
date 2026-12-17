@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá — Aptología (1631 estudios)
+# Estudios de vivienda: Canadá — Aptología (1633 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1137,6 +1137,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Maple Ridge (Canadá) vs Tomelloso (España): Maple Ridge (Canadá) es 5,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-tomelloso-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-tomelloso-es>
 - [Venta en Maple Ridge (Canadá) vs Torres Vedras (Portugal): Maple Ridge (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-torres-vedras-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-torres-vedras-pt>
 - [Venta en Maple Ridge (Canadá) vs Toulouse (Francia): Maple Ridge (Canadá) es 3,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-toulouse-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-toulouse-fr>
+- [Venta en Maple Ridge (Canadá) vs Tours (Francia): Maple Ridge (Canadá) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-tours-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-tours-fr>
 - [Venta en Maple Ridge (Canadá) vs Troyes (Francia): Maple Ridge (Canadá) es 7,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-troyes-fr>
 - [Venta en Maple Ridge (Canadá) vs Valladolid (España): Maple Ridge (Canadá) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-ca-vs-valladolid-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-ca-vs-valladolid-es>
 - [Venta en Maple Ridge (Canadá) vs Vernon (Canadá): Maple Ridge (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-maple-ridge-vs-vernon.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-maple-ridge-vs-vernon>
@@ -1276,6 +1277,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Neuquén (Argentina) vs Poitiers (Francia): Neuquén (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-neuquen-ar-vs-poitiers-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-neuquen-ar-vs-poitiers-fr>
 - [Venta en Neuquén (Argentina) vs San Rafael (Argentina): Neuquén (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-neuquen-vs-san-rafael.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-neuquen-vs-san-rafael>
 - [Venta en New Westminster (Canadá) vs Odemira (Portugal): New Westminster (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-new-westminster-ca-vs-odemira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-new-westminster-ca-vs-odemira-pt>
+- [Venta en New Westminster (Canadá) vs Palma de Mallorca (España): Palma de Mallorca (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-new-westminster-ca-vs-palma-de-mallorca-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-new-westminster-ca-vs-palma-de-mallorca-es>
 - [Venta en New Westminster (Canadá) vs Pelotas (Brasil): New Westminster (Canadá) es 6,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-new-westminster-ca-vs-pelotas-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-new-westminster-ca-vs-pelotas-br>
 - [Venta en New Westminster (Canadá) vs Port Moody (Canadá): Port Moody (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-new-westminster-vs-port-moody.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-new-westminster-vs-port-moody>
 - [Venta en New Westminster (Canadá) vs Portimão (Portugal): New Westminster (Canadá) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-new-westminster-ca-vs-portimao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-new-westminster-ca-vs-portimao-pt>
