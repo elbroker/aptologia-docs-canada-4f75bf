@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá — Aptología (1634 estudios)
+# Estudios de vivienda: Canadá — Aptología (1635 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1261,6 +1261,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Nanaimo (Canadá) vs Surrey (Canadá): Surrey (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-vs-surrey.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-vs-surrey>
 - [Venta en Nanaimo (Canadá) vs Troyes (Francia): Nanaimo (Canadá) es 4,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-ca-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-ca-vs-troyes-fr>
 - [Venta en Nanaimo (Canadá) vs Vicente López (Argentina): Nanaimo (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-ca-vs-vicente-lopez-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-ca-vs-vicente-lopez-ar>
+- [Venta en Nanaimo (Canadá) vs Vila Franca de Xira (Portugal): Nanaimo (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-ca-vs-vila-franca-de-xira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-ca-vs-vila-franca-de-xira-pt>
 - [Venta en Nanaimo (Canadá) vs Vila Real de Santo António (Portugal): Vila Real de Santo António (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-ca-vs-vila-real-de-santo-antonio-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-ca-vs-vila-real-de-santo-antonio-pt>
 - [Venta en Nanaimo (Canadá) vs Villa Carlos Paz (Argentina): Nanaimo (Canadá) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-nanaimo-ca-vs-villa-carlos-paz-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nanaimo-ca-vs-villa-carlos-paz-ar>
 - [Venta en Nazaré (Portugal) vs Papudo (Chile): Nazaré (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-nazare-pt-vs-papudo-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-nazare-pt-vs-papudo-cl>
