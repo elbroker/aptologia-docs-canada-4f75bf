@@ -1,0 +1,16 @@
+# Venta en Kelowna (Canadá) vs Paredes (Portugal): Kelowna (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Kelowna (Canadá) (US$ 533.401, n = 1.373) y Paredes (Portugal) (US$ 324.745, n = 468) en diciembre de 2026. Kelowna (Canadá) es 1,6 veces más cara que Paredes (Portugal) en dólares. Por m²: US$ 3.570 frente a US$ 2.936. Ajustado por poder de compra (PPA), la relación es 0,9. Datos en CSV y JSON (CC BY 4.0).
+
+## Qué dicen los datos
+
+- Por m²: US$ 3.570 en Kelowna (Canadá) y US$ 2.936 en Paredes (Portugal).
+- Ajustado por PPA: 602.150,1 y 521.999,7 dólares internacionales.
+- Kelowna (Canadá): mediana C$ 759.000 (US$ 533.401).
+- Paredes (Portugal): mediana 300.000 € (US$ 324.745).
+
+**Muestra:** 1.841 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-paredes-pt](https://www.aptologia.com/estudios/comparar-venta-kelowna-ca-vs-paredes-pt)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
