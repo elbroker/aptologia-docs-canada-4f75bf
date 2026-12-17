@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá — Aptología (449 estudios)
+# Estudios de vivienda: Canadá — Aptología (450 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -410,6 +410,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Prince George (Canadá) vs Vigo (España): Vigo (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-prince-george-ca-vs-vigo-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-prince-george-ca-vs-vigo-es>
 - [Venta en Prince George (Canadá) vs Vila Nova de Famalicão (Portugal): Vila Nova de Famalicão (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-prince-george-ca-vs-vila-nova-de-famalicao-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-prince-george-ca-vs-vila-nova-de-famalicao-pt>
 - [Venta en Prince George (Canadá) vs Villa la Angostura (Argentina): Prince George (Canadá) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-prince-george-ca-vs-villa-la-angostura-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-prince-george-ca-vs-villa-la-angostura-ar>
+- [Venta en Prince George (Canadá) vs Zapallar (Chile): Zapallar (Chile) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-prince-george-ca-vs-zapallar-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-prince-george-ca-vs-zapallar-cl>
 - [Venta en Regina (Canadá) vs Richmond (Canadá): Richmond (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-regina-vs-richmond.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-regina-vs-richmond>
 - [Venta en Regina (Canadá) vs Rouen (Francia): Regina (Canadá) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-regina-ca-vs-rouen-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-regina-ca-vs-rouen-fr>
 - [Venta en Regina (Canadá) vs Royan (Francia): Royan (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-regina-ca-vs-royan-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-regina-ca-vs-royan-fr>
