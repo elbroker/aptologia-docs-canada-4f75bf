@@ -1,4 +1,4 @@
-# Estudios de vivienda: Canadá — Aptología (1633 estudios)
+# Estudios de vivienda: Canadá — Aptología (1634 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -282,6 +282,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Burnaby (Canadá) vs Covilhã (Portugal): Burnaby (Canadá) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-covilha-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-covilha-pt>
 - [Venta en Burnaby (Canadá) vs Câmara de Lobos (Portugal): Burnaby (Canadá) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-camara-de-lobos-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-camara-de-lobos-pt>
 - [Venta en Burnaby (Canadá) vs Córdoba (Argentina): Burnaby (Canadá) es 4,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-cordoba-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-cordoba-ar>
+- [Venta en Burnaby (Canadá) vs Duncan (Canadá): Burnaby (Canadá) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-vs-duncan.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-vs-duncan>
 - [Venta en Burnaby (Canadá) vs Faro (Portugal): Faro (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-faro-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-faro-pt>
 - [Venta en Burnaby (Canadá) vs Figueira da Foz (Portugal): Burnaby (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-figueira-da-foz-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-figueira-da-foz-pt>
 - [Venta en Burnaby (Canadá) vs Funes (Argentina): Burnaby (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-burnaby-ca-vs-funes-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-burnaby-ca-vs-funes-ar>
